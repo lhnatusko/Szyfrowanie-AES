@@ -6,7 +6,7 @@ DECRYPTED_FILE="/tmp/decrypted_file.txt"
 PASSWORD="haslo"
 
 mkdir -p "$(dirname "$INPUT_FILE")"
-echo "To jest tajna wiadomosc, ktora chcemy zaszyfrowac." > "$INPUT_FILE"
+echo "wiadomosc do zaszyfrowania." > "$INPUT_FILE"
 
 echo "--- Szyfrowanie ---"
 openssl enc -aes-256-cbc -salt -iter 10000 -in "$INPUT_FILE" -out "$ENCRYPTED_FILE" -pass pass:"$PASSWORD"
